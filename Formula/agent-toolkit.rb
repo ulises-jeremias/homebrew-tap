@@ -1,7 +1,7 @@
 class AgentToolkit < Formula
   desc "Composable AI agent toolkit — native V CLI (GitHub Release binaries)"
   homepage "https://github.com/ulises-jeremias/agent-toolkit"
-  version "1.51.1"
+  version "1.52.0"
   license "MIT"
 
   # GitHub Release binaries are used until a release publishes versioned
@@ -10,23 +10,23 @@ class AgentToolkit < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ulises-jeremias/agent-toolkit/releases/download/v1.51.1/agent-toolkit-1.51.1-macos-arm64.tar.gz"
-      sha256 "28cc8f4d767eb8e0aea6ad7560027637493d43f74093bf92264a87f18943ddf7"
+      url "https://github.com/ulises-jeremias/agent-toolkit/releases/download/v1.52.0/agent-toolkit-1.52.0-macos-arm64.tar.gz"
+      sha256 "7b7f3680723820e680572aafc97025de11d07d9d5ba0d9ea76331e3f37e5ed1e"
     end
     on_intel do
-      url "https://github.com/ulises-jeremias/agent-toolkit/releases/download/v1.51.1/agent-toolkit-1.51.1-macos-x86_64.tar.gz"
-      sha256 "151f6277db9dcb34ed89940061abfd1b9d5e7172a06cfefbc19a4f797ca2c768"
+      url "https://github.com/ulises-jeremias/agent-toolkit/releases/download/v1.52.0/agent-toolkit-1.52.0-macos-x86_64.tar.gz"
+      sha256 "101bf664d899c0aa879e0e9dee4be127ae74a29f5eb68af39c18376c03a5dd74"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ulises-jeremias/agent-toolkit/releases/download/v1.51.1/agent-toolkit-1.51.1-linux-x86_64.tar.gz"
-      sha256 "e278100183cbe89fee4a906c07d7a7dcefa407e048ceb872986694d806fb7ef9"
+      url "https://github.com/ulises-jeremias/agent-toolkit/releases/download/v1.52.0/agent-toolkit-1.52.0-linux-x86_64.tar.gz"
+      sha256 "4b2fcad09691269a92445f4a0d565367aa57be37f3a57c1b4f93384a2c7d9cc9"
     end
     on_arm do
-      url "https://github.com/ulises-jeremias/agent-toolkit/releases/download/v1.51.1/agent-toolkit-1.51.1-linux-arm64.tar.gz"
-      sha256 "38ff0ff4ccc3a428606858f0db5517310a48a083337347e77151216378857268"
+      url "https://github.com/ulises-jeremias/agent-toolkit/releases/download/v1.52.0/agent-toolkit-1.52.0-linux-arm64.tar.gz"
+      sha256 "4bfa98f229a77f44dd553c6139c3251b19eecb340230d6541436a3891f376ecc"
     end
   end
 
